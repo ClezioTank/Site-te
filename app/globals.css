@@ -24,6 +24,12 @@
   }
 }
 
+/* Keep the complete agency phone numbers on a single line on small screens. */
+#contacto a[href*="wa.me"],
+#contacto a[href^="tel:"] {
+  white-space: nowrap;
+}
+
 .tabular-nums {
   font-variant-numeric: tabular-nums;
 }

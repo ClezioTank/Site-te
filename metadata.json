@@ -1,0 +1,6 @@
+{
+  "name": "FJ Imóveis & Investimentos",
+  "description": "Demonstração institucional da FJ Imóveis & Investimentos: terreno de 240 hectares na primeira linha junto à Cidade da China e Vivenda T3+1 na Samba Grande, em Angola.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

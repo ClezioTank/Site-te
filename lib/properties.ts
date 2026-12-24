@@ -30,10 +30,10 @@ export interface PropertyItem {
 }
 
 export const WHATSAPP_CONTACT = {
-  display: '956 353 22',
-  digits: '95635322',
+  display: '956 353 223',
+  digits: '956353223',
   label: 'WhatsApp de atendimento',
-  href: 'tel:+24495635322',
+  href: 'tel:+244956353223',
   defaultMessage:
     'Olá, FJ Imóveis & Investimentos! Estava a visitar o vosso site e gostaria de falar com um consultor sobre os imóveis disponíveis e possibilidades de negociação.',
 };
